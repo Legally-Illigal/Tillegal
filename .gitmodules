@@ -1,0 +1,9 @@
+[submodule "tillegal-ai"]
+	path = tillegal-ai
+	url = https://github.com/Legally-Illigal/tillegal-ai.git
+[submodule "tillegal-be"]
+	path = tillegal-be
+	url = https://github.com/Legally-Illigal/tillegal-be.git
+[submodule "tillegal-fe"]
+	path = tillegal-fe
+	url = https://github.com/Legally-Illigal/tillegal-fe.git
